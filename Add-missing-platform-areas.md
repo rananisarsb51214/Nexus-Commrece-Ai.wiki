@@ -1,0 +1,1 @@
+The current sidebar is missing several platform-level areas for a full e-commerce + AI SaaS system. Based on the architecture review, I’d expand it with multi-tenancy, billing, integrations, automation, analytics, content, platform governance, developer APIs, and disaster recovery. �
